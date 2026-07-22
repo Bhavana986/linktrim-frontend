@@ -1,0 +1,20 @@
+# Frontend
+node_modules/
+dist/
+
+# Environment files
+.env
+
+# Backend
+backend/
+
+# Python virtual env
+venv/
+backend/venv/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
